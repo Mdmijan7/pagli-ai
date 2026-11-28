@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">পাগলি এআই (Pagli AI)</string>
+    <string name="assistant_wake_word">পাগলি</string>
+    <string name="accessibility_service_description">পাগলি এআই সম্পূর্ণ এক্সেসিবিলিটি কন্ট্রোল - ভয়েস কমান্ডের মাধ্যমে মোবাইল পরিচালনা, অ্যাপ খোলা এবং ব্যাকগ্রাউন্ড ওয়েব সার্চ এজেন্ট।</string>
+</resources>

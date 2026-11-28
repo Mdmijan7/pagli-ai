@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.PagliAI" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF69B4</item>
+        <item name="colorPrimaryVariant">#C71585</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#00E5FF</item>
+    </style>
+</resources>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/pagli_wallpaper_bg">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#66000000" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:id="@+id/ivPagliLogo"
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:src="@drawable/pagli_logo"
+            android:contentDescription="Pagli AI Logo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="পাগলি এআই (Pagli AI)"
+            android:textColor="#FFFFFF"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvMetricsStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="হ্যালো বস! এজেন্ট সিস্টেম রেডি।"
+            android:textColor="#00E5FF"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnStartBubble"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#FF69B4"
+            android:text="পাগলি বাবুল চালু করুন (১ ইঞ্চি ফ্লোটিং)"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnEnableAccessibility"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#1E88E5"
+            android:text="এক্সেসিবিলিটি পারমিশন দিন"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnEnableNotification"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#00897B"
+            android:text="অমনিচ্যানেল মেসেজ এজেন্ট চালু করুন"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+</RelativeLayout>
