@@ -94,7 +94,7 @@ public class PagliFloatingBubbleService extends Service {
         Notification notification = new NotificationCompat.Builder(this, channelId)
                 .setContentTitle("পাগলি এআই চালু আছে")
                 .setContentText("বস, আমি ব্যাকগ্রাউন্ডে আপনার কমান্ডের জন্য অপেক্ষা করছি।")
-                .setSmallIcon(R.drawable.pagli_logo)
+                .setSmallIcon(android.R.drawable.sym_def_app_icon)
                 .build();
         startForeground(101, notification);
     }

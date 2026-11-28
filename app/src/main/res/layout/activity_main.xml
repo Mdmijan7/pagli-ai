@@ -2,7 +2,7 @@
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/pagli_wallpaper_bg">
+    android:background="#121826">
 
     <View
         android:layout_width="match_parent"
@@ -21,7 +21,7 @@
             android:id="@+id/ivPagliLogo"
             android:layout_width="130dp"
             android:layout_height="130dp"
-            android:src="@drawable/pagli_logo"
+            android:src="@android:drawable/sym_def_app_icon"
             android:contentDescription="Pagli AI Logo" />
 
         <TextView
